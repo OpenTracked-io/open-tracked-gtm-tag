@@ -1,0 +1,5 @@
+homepage: "https://opentracked.io"
+documentation: "https://docs.opentracked.io/google-tag-manager"
+versions:
+  - sha: 80495369190666e96bd8b3ac7d1706c0b9b0c767
+    changeNotes: "First release. Install the Open Tracked pixel and send product, cart, checkout, purchase, search, lead, sign up, subscribe, custom and identify events."
